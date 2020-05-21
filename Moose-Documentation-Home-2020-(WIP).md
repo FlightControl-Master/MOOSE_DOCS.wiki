@@ -1,8 +1,8 @@
-Troubleshooting & self help with issues
+# Troubleshooting & self help with issues
 
 Script troubleshooting and debugging comprises the single most important skill for improving Lua competency. The DCS logs comprise the primary tool to understand how a script malfunctioned and to learn script debugging. No one writes perfect code: all script writers make mistakes! Text copy-and-paste stands alone as the most common script-killer. 
 
-Before asking for help, please do read and understand all parts of this guide, especially with respect to:
+**Before asking for help, please do read and understand all parts of this guide, especially with respect to:**
 
 •	Using Discord rather than Forums
 •	Using the PC app rather than your phone
@@ -13,7 +13,7 @@ Before asking for help, please do read and understand all parts of this guide, e
 •	Identifying common issues. “X is nil, function not found,” etc.
 •	Debugging a script with env.info, messages and similar
 •	Serializing a table to discover its contents 
-How to succeed in asking for help  
+## How to succeed in asking for help  
 Remembering our manners, successfully getting help on Discord or the Forums depends on two things.
 
 1.	The tone it was asked in
@@ -23,9 +23,9 @@ Someone once said, “There are no stupid questions, only stupid people”. This
 You never saw someone put up their hand in class to a question they couldn’t answer, right? 
 Neither will anyone else volunteer an answer, to a question they cannot answer. Let’s look at REAL examples:
 
-“Can anyone help me with a problem?” This question is unanswerable, we simply don’t know until the question is put. Additionally, it invites ridicule for the 500 people online thinking up funny replies. I personally ignore these questions as it invites conversation that is obvious and can be skipped. We might help, but it sounds like you are hiding something, and we don’t want to be trapped by offering then to find we know nothing of the topic matter and wasting our time. Ask the question you mean to ask, don’t hang around waiting for someone to say yes, followed by, ‘I don’t know’. The person with the answer may be sleeping thousands of miles away, were you going to wait?
+**“Can anyone help me with a problem?”** This question is unanswerable, we simply don’t know until the question is put. Additionally, it invites ridicule for the 500 people online thinking up funny replies. I personally ignore these questions as it invites conversation that is obvious and can be skipped. We might help, but it sounds like you are hiding something, and we don’t want to be trapped by offering then to find we know nothing of the topic matter and wasting our time. Ask the question you mean to ask, don’t hang around waiting for someone to say yes, followed by, ‘I don’t know’. The person with the answer may be sleeping thousands of miles away, were you going to wait?
 
-“Moose is broken” or “SPAWN doesn’t work?” “Is SPAWN broken/working?”
+**“Moose is broken” or “SPAWN doesn’t work?” “Is SPAWN broken/working?”**
 Are all saying, “I’ve goofed somewhere but I am convinced it cannot be me.” Start with the assumption that you goofed and things will run more smoothly. No one is perfect. Ignore what your mother said.
 
 “My script doesn’t work. I want to do X and I explicitly followed the instructions, but it’s broken”
